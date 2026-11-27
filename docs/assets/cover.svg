@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">SMS Spam Classification</title>
+  <desc id="desc">Classical NLP, carefully compared. AIUB Group 11. Bag of Words, TF-IDF, and word embeddings.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e33"/><stop offset="1" stop-color="#07111e"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#71e6c4"/><stop offset="1" stop-color="#8ccdf5"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b5d4ee" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1280" height="460" fill="url(#bg)"/>
+  <rect width="1280" height="460" fill="url(#grid)"/>
+  <rect x="64" y="66" width="46" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="124" y="74" fill="#9ab5cb" font-size="14" letter-spacing="3">NATURAL LANGUAGE PROCESSING</text>
+    <text x="64" y="166" fill="#f1f6fb" font-size="61" font-weight="700" letter-spacing="-2">SMS Spam</text>
+    <text x="64" y="235" fill="#f1f6fb" font-size="61" font-weight="700" letter-spacing="-2">Classification</text>
+    <text x="67" y="285" fill="#b8ccdd" font-size="23">Classical NLP, carefully compared.</text>
+    <text x="67" y="352" fill="#76dfc3" font-size="16">BAG OF WORDS</text>
+    <circle cx="223" cy="346" r="2" fill="#65839c"/>
+    <text x="244" y="352" fill="#76dfc3" font-size="16">TF-IDF</text>
+    <circle cx="321" cy="346" r="2" fill="#65839c"/>
+    <text x="342" y="352" fill="#76dfc3" font-size="16">WORD EMBEDDINGS</text>
+    <text x="67" y="405" fill="#7e99af" font-size="14" letter-spacing="1.5">AIUB · CSC4233 · SECTION A · GROUP 11</text>
+  </g>
+  <g transform="translate(805 80)">
+    <rect x="0" y="4" width="355" height="271" rx="23" fill="#13283a" stroke="#27485a"/>
+    <circle cx="28" cy="30" r="4" fill="#72d9ba"/>
+    <circle cx="45" cy="30" r="4" fill="#476378"/>
+    <circle cx="62" cy="30" r="4" fill="#476378"/>
+    <path d="M0 52H355" stroke="#27485a"/>
+    <rect x="25" y="78" width="305" height="66" rx="12" fill="#1b3b45"/>
+    <path d="m46 109 8 8 15-17" fill="none" stroke="#7fe6c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="86" y="98" width="183" height="7" rx="3.5" fill="#a1d7cc" opacity=".8"/>
+    <rect x="86" y="116" width="126" height="6" rx="3" fill="#568c87"/>
+    <rect x="25" y="162" width="305" height="66" rx="12" fill="#392c35"/>
+    <path d="m48 185 17 17m0-17-17 17" stroke="#f6b5a0" stroke-width="3" stroke-linecap="round"/>
+    <rect x="86" y="182" width="151" height="7" rx="3.5" fill="#dfb4a9" opacity=".85"/>
+    <rect x="86" y="200" width="201" height="6" rx="3" fill="#946f72"/>
+    <path d="M77 292h200" stroke="url(#accent)" stroke-width="2" opacity=".6"/>
+    <text x="177" y="325" fill="#8ba7bc" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" letter-spacing="2">FROM TEXT TO EVIDENCE</text>
+  </g>
+</svg>
