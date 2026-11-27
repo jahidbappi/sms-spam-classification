@@ -1,0 +1,195 @@
+{
+  "provenance": "Transcribed programmatically from the supplied notebook saved outputs; not a fresh training run.",
+  "seed": 42,
+  "dataset": {
+    "name": "UCI SMS Spam Collection",
+    "rows": 5574,
+    "ham": 4827,
+    "spam": 747,
+    "unique_message_texts": 5171,
+    "csv_sha256": "7bc73c2b96d18098dd1de8d1ac33b9a5a28ae690d5a99b7fcb48ef4ae62c613b"
+  },
+  "split": {
+    "train": 3901,
+    "validation": 836,
+    "test": 837,
+    "stratified": true
+  },
+  "selection_metric": "Validation macro-F1",
+  "selected_model": {
+    "Representation": "BoW (Count Vectors)",
+    "Classifier": "Logistic Regression",
+    "Tuned Hyperparameters": "C=10.0, max_feat=3000",
+    "Val Macro-F1": 0.9819,
+    "Test Accuracy": 0.9928,
+    "Test Macro-Precision": 0.9882,
+    "Test Macro-Recall": 0.9808,
+    "Test Macro-F1": 0.9844
+  },
+  "selected_preprocessing": "V4_DropStop_Lemmatization",
+  "embedding_backend_in_saved_notebook": "gensim.Word2Vec (Skip-gram)",
+  "confusion_matrix": {
+    "labels": [
+      "ham",
+      "spam"
+    ],
+    "rows": "actual",
+    "columns": "predicted",
+    "values": [
+      [
+        723,
+        2
+      ],
+      [
+        4,
+        108
+      ]
+    ]
+  },
+  "error_analysis": {
+    "selected_model_errors": 6,
+    "pooled_cases_inspected": 22
+  },
+  "models": [
+    {
+      "Representation": "Baseline (Majority)",
+      "Classifier": "DummyClassifier",
+      "Tuned Hyperparameters": "strategy='most_frequent'",
+      "Val Macro-F1": 0.4641,
+      "Test Accuracy": 0.8662,
+      "Test Macro-Precision": 0.4331,
+      "Test Macro-Recall": 0.5,
+      "Test Macro-F1": 0.4641
+    },
+    {
+      "Representation": "BoW (Count Vectors)",
+      "Classifier": "Multinomial Naive Bayes",
+      "Tuned Hyperparameters": "alpha=0.25, max_feat=3000",
+      "Val Macro-F1": 0.972,
+      "Test Accuracy": 0.9821,
+      "Test Macro-Precision": 0.9538,
+      "Test Macro-Recall": 0.9708,
+      "Test Macro-F1": 0.9621
+    },
+    {
+      "Representation": "BoW (Count Vectors)",
+      "Classifier": "Logistic Regression",
+      "Tuned Hyperparameters": "C=10.0, max_feat=3000",
+      "Val Macro-F1": 0.9819,
+      "Test Accuracy": 0.9928,
+      "Test Macro-Precision": 0.9882,
+      "Test Macro-Recall": 0.9808,
+      "Test Macro-F1": 0.9844
+    },
+    {
+      "Representation": "BoW (Count Vectors)",
+      "Classifier": "Linear SVM",
+      "Tuned Hyperparameters": "C=0.05, max_feat=3000",
+      "Val Macro-F1": 0.9816,
+      "Test Accuracy": 0.994,
+      "Test Macro-Precision": 0.9927,
+      "Test Macro-Recall": 0.9815,
+      "Test Macro-F1": 0.987
+    },
+    {
+      "Representation": "TF-IDF (Unigram 1,1)",
+      "Classifier": "Multinomial Naive Bayes",
+      "Tuned Hyperparameters": "alpha=0.1, max_feat=3000",
+      "Val Macro-F1": 0.9764,
+      "Test Accuracy": 0.9857,
+      "Test Macro-Precision": 0.976,
+      "Test Macro-Recall": 0.9615,
+      "Test Macro-F1": 0.9686
+    },
+    {
+      "Representation": "TF-IDF (Unigram 1,1)",
+      "Classifier": "Logistic Regression",
+      "Tuned Hyperparameters": "C=5.0, max_feat=3000",
+      "Val Macro-F1": 0.9742,
+      "Test Accuracy": 0.9928,
+      "Test Macro-Precision": 0.9811,
+      "Test Macro-Recall": 0.9883,
+      "Test Macro-F1": 0.9847
+    },
+    {
+      "Representation": "TF-IDF (Unigram 1,1)",
+      "Classifier": "Linear SVM",
+      "Tuned Hyperparameters": "C=1.0, max_feat=3000",
+      "Val Macro-F1": 0.9767,
+      "Test Accuracy": 0.994,
+      "Test Macro-Precision": 0.9889,
+      "Test Macro-Recall": 0.9852,
+      "Test Macro-F1": 0.9871
+    },
+    {
+      "Representation": "TF-IDF (Uni+Bigram 1,2)",
+      "Classifier": "Multinomial Naive Bayes",
+      "Tuned Hyperparameters": "alpha=0.05, max_feat=3000",
+      "Val Macro-F1": 0.9686,
+      "Test Accuracy": 0.9904,
+      "Test Macro-Precision": 0.9866,
+      "Test Macro-Recall": 0.9718,
+      "Test Macro-F1": 0.9791
+    },
+    {
+      "Representation": "TF-IDF (Uni+Bigram 1,2)",
+      "Classifier": "Logistic Regression",
+      "Tuned Hyperparameters": "C=1.0, max_feat=3000",
+      "Val Macro-F1": 0.9744,
+      "Test Accuracy": 0.9928,
+      "Test Macro-Precision": 0.9845,
+      "Test Macro-Recall": 0.9845,
+      "Test Macro-F1": 0.9845
+    },
+    {
+      "Representation": "TF-IDF (Uni+Bigram 1,2)",
+      "Classifier": "Linear SVM",
+      "Tuned Hyperparameters": "C=0.05, max_feat=3000",
+      "Val Macro-F1": 0.9794,
+      "Test Accuracy": 0.9928,
+      "Test Macro-Precision": 0.9845,
+      "Test Macro-Recall": 0.9845,
+      "Test Macro-F1": 0.9845
+    },
+    {
+      "Representation": "Word2Vec (Avg 100d)",
+      "Classifier": "Logistic Regression",
+      "Tuned Hyperparameters": "C=0.5, weight=None",
+      "Val Macro-F1": 0.9625,
+      "Test Accuracy": 0.9833,
+      "Test Macro-Precision": 0.9707,
+      "Test Macro-Recall": 0.9564,
+      "Test Macro-F1": 0.9634
+    },
+    {
+      "Representation": "Word2Vec (Avg 100d)",
+      "Classifier": "Linear SVM",
+      "Tuned Hyperparameters": "C=0.05, weight=None",
+      "Val Macro-F1": 0.9625,
+      "Test Accuracy": 0.9869,
+      "Test Macro-Precision": 0.9768,
+      "Test Macro-Recall": 0.966,
+      "Test Macro-F1": 0.9713
+    },
+    {
+      "Representation": "Word2Vec (Avg 100d)",
+      "Classifier": "Gaussian Naive Bayes (Optional)",
+      "Tuned Hyperparameters": "var_smoothing=1e-09",
+      "Val Macro-F1": 0.9427,
+      "Test Accuracy": 0.9749,
+      "Test Macro-Precision": 0.9338,
+      "Test Macro-Recall": 0.9629,
+      "Test Macro-F1": 0.9476
+    },
+    {
+      "Representation": "Word2Vec (Avg 100d)",
+      "Classifier": "Feedforward NN / MLP (Optional)",
+      "Tuned Hyperparameters": "hidden=(64,), alpha=0.0001",
+      "Val Macro-F1": 0.9742,
+      "Test Accuracy": 0.9881,
+      "Test Macro-Precision": 0.9742,
+      "Test Macro-Recall": 0.9742,
+      "Test Macro-F1": 0.9742
+    }
+  ]
+}
