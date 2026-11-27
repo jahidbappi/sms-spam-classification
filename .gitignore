@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded corpora and notebook checkpoints
+.nltk_data/
+.ipynb_checkpoints/
+
+# Local credentials and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Operating-system metadata
+.DS_Store
+._*
+__MACOSX/
+
+# Fresh executions remain local until deliberately reviewed
+NLP_Midterm.executed.ipynb

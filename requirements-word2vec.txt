@@ -1,0 +1,3 @@
+# Optional: enables genuine skip-gram Word2Vec instead of the PPMI/SVD fallback.
+-r requirements.txt
+gensim>=4.3.3
